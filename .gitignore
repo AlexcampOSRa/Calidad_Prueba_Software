@@ -1,0 +1,34 @@
+$gitignoreContent = @"
+# --- Flutter / Dart ---
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/android/**/debug/
+**/android/**/release/
+app.*.symbols
+app.*.map.json
+
+# --- Python / IA ---
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/.venv/
+**/venv/
+**/ENV/
+**/.env
+**/.pytest_cache/
+
+# --- IDEs y SO ---
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+*.log
+"@
+
+Set-Content -Path .gitignore -Value $gitignoreContent -Encoding UTF8

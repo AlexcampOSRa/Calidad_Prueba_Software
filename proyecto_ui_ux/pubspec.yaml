@@ -1,0 +1,67 @@
+name: vocal_trainer
+description: Clasificador Vocal Inteligente - Proyecto IA UTEPSA
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Grabación de audio
+  record: 5.2.0
+
+  # Manejo de permisos
+  permission_handler: ^11.3.1
+
+
+  # Rutas de archivos
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+
+  # Estado (Provider)
+  provider: ^6.1.2
+
+  # HTTP para conexión con Flask
+  http: ^1.2.2
+
+  
+  # Íconos de Material Design
+  cupertino_icons: ^1.0.6
+  
+  # Google Fonts para Quicksand
+  google_fonts: ^6.1.0
+  
+  # Navegación y estado (para después)
+  # provider: ^6.1.1
+  
+  # HTTP para conectar con Python (para después)
+  # http: ^1.2.0
+  
+  # Audio (para después)
+  # flutter_sound: ^9.2.13
+  # permission_handler: ^11.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Aquí puedes agregar assets personalizados
+  # assets:
+  #   - assets/images/
+
+  # --- AGREGA ESTO AL FINAL ---
+dependency_overrides:
+  # Esto fuerza a usar una versión de Linux que SÍ tiene la función que te falta
+  record_linux: ^1.1.0 
+  # Esto alinea la interfaz para que no peleen
+  record_platform_interface: ^1.4.0
