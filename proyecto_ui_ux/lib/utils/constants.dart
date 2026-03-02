@@ -7,7 +7,7 @@ class AppConstants {
  
   
   /// IP del servidor Python Flask
-  static const String serverIP = "10.10.81.56";
+  static const String serverIP = "192.168.100.11";
   
   /// Puerto del servidor
   static const int serverPort = 5000;
